@@ -1,42 +1,27 @@
 # Zhiren Gong - Academic Homepage
 
-Personal academic website for Zhiren Gong.
+[Homepage](https://gongzhiren.github.io/personal-website/) · [Publications](https://gongzhiren.github.io/personal-website/publications.html)
 
 ## Local Preview
 
 ```bash
-cd "/scratch/gongzhiren/personal"
-python -m http.server 8090
+python3 -m http.server --bind 127.0.0.1 8090
 ```
 
-Open: `http://localhost:8090`
+Open: `http://127.0.0.1:8090`
 
 ## Project Structure
 
-- `index.html`: page layout and content
+- `index.html`: profile, news and research highlights
+- `publications.html`: publication list and resource links
 - `styles.css`: styling and responsive layout
 - `script.js`: tab switching, smooth navigation, and TL;DR toggles
 - `assets/`, `paper_picture/`, `icon/`, `logo/`: images and visual assets
 
-## Open Source and Deployment
+## Publishing
 
-1. Create a public GitHub repository (for example: `GongZhiren-homepage`).
-2. Add remote and push:
-
-```bash
-cd "/scratch/gongzhiren/personal"
-git remote add origin https://github.com/<your-username>/<repo-name>.git
-git branch -M main
-git push -u origin main
-```
-
-3. Enable GitHub Pages:
-   - `Settings -> Pages`
-   - Source: `Deploy from a branch`
-   - Branch: `main`, folder: `/ (root)`
-
-Your site URL will be:
-`https://<your-username>.github.io/<repo-name>/`
+GitHub Pages serves the repository root on `main`. When editing a publication,
+check the author order and links in both `index.html` and `publications.html`.
 
 ## License
 

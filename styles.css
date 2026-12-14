@@ -374,6 +374,10 @@ h1 {
   white-space: nowrap;
 }
 
+@media (max-width: 480px) {
+  .news-topic { white-space: normal; }
+}
+
 .news-line img {
   width: 16px;
   height: 16px;
