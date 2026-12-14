@@ -2,21 +2,35 @@
 *.swp
 *~
 
-# Private/raw source materials not needed for website deployment
-CV of Zhiren Gong.docx
-Recent News.txt
-个人信息.txt
-个人照片.jpg
-注意事项.txt
-照片素材/coauthor名单.txt
-4657fcd0c3e6faf0f35c641d07d84eb7.jpg
+# Private documents and raw photos at the site root
+/*.docx
+/*.txt
+/*.jpg
+!/证件照.jpg
+/照片素材/*.txt
+
+# Local configuration, keys and generated files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.log
+*.aux
+*.blg
+*.sha
+*.sha1
+*.sha256
+*.sha512
+SHA256SUMS
 
 # Paper source folders (site only uses selected exported assets)
 paper1/
 paper3/
 paper4/
 paper5/*.pdf
-paper5/b3e510da-8176-40c4-a326-83be0733fa96.png
+paper5/????????-????-????-????-????????????.png
 paper6/*
 !paper6/overview.png
 
